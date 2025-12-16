@@ -1,55 +1,55 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: 1.0.0 → 1.0.0 (initial constitution for project)
+- Added sections: [SPEC-DRIVEN DEVELOPMENT, RAG CHATBOT INTEGRATION, DCOUSAURUS DEPLOYMENT, AI COLLABORATION PROTOCOLS, CODE QUALITY STANDARDS, SECURITY & PERFORMANCE]
+- Templates requiring updates: None (initial creation)
+- Follow-up TODOs: None
+-->
+# Hackathon Book Project Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Spec-Driven Development Approach
+The development process must follow the Spec-Driven methodology using Spec-Kit Plus. All features must begin with a specification in the `specs/` directory before implementation. This ensures clear requirements, testable outcomes, and reproducible development processes. Each feature follows the workflow: `/sp.specify` → `/sp.plan` → `/sp.tasks` → `/sp.implement`
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### RAG Chatbot Integration First
+Every architectural decision must prioritize the integration of the Retrieval-Augmented Generation (RAG) chatbot. The chatbot must be designed as a core component from the start, not an afterthought. This includes planning for Qdrant vector storage, OpenAI integration, FastAPI backend, and Neon Postgres database from initial design phases.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Docusaurus Deployment Standard
+The book content must be created in Docusaurus markdown format and deployed to GitHub Pages. All content and feature development must align with Docusaurus standards and requirements to ensure seamless deployment and optimal user experience on the public platform.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### AI Collaboration Protocols
+All implementation must leverage AI-assisted development tools and structured prompts. Every significant implementation session must be logged as a Prompt History Record (PHR) in `history/prompts/`, capturing the successful prompts and approaches used with AI coding tools.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Code Quality Imperative
+All code must follow PEP 8 standards, include type hints where applicable, and maintain 100% test coverage for critical components. Code must be modular, well-documented, and include comprehensive tests to ensure stability and maintainability throughout the project lifecycle.
 
-### [PRINCIPLE_6_NAME]
+### Security & Performance Standards
+Security and performance requirements must be enforced from the initial development phase. Authentication must be implemented where needed using JWT, secrets must be stored in environment variables, and RAG queries must be protected from injection attacks. Chatbot responses must be delivered within 5 seconds.
 
+## Development Standards
 
-[PRINCIPLE__DESCRIPTION]
+### Technology Stack Requirements
+The project must utilize the specified technology stack: OpenAI Agents/ChatKit SDKs for the chatbot, FastAPI for the backend, Neon Serverless Postgres for the database, and Qdrant Cloud Free Tier for vector storage. All architectural decisions must align with these core technologies.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Documentation & History Requirements
+Every feature must have specifications in `specs/`, Architectural Decision Records (ADRs) in `history/adr/`, and PHRs in `history/prompts/`. Documentation must be comprehensive, clear, and maintained throughout the development process.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Quality Gates & Validation
+Manual testing must confirm no critical bugs, automated tests must pass before merging, and chatbot accuracy must exceed 90% for general book questions. The chatbot must handle selected-text queries without hallucination.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Development Workflow
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Git Workflow & Commit Standards
+Use Git with meaningful commits following conventional commit format. Project structure follows Spec-Kit Plus: `specs/`, `history/`, etc. Each commit should represent a logical unit of work with a clear message describing the change.
+
+### Feature Implementation Process
+Features must be developed using the Spec-Driven approach: specification → planning → task creation → implementation. Each step must be properly documented in the appropriate directories, with successful AI interactions captured as PHRs.
+
+### Intelligence Accumulation
+After successful implementations, capture reusable intelligence as skills, subagents, or tools. At minimum, create 3 ADRs, 5 PHRs, and 1 reusable component during the project lifecycle to ensure knowledge preservation for future sessions.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+All development must comply with this constitution, which supersedes other practices. Amendments require documentation in the history/adr/ directory with proper approval. Code reviews must verify constitution compliance before merging. The constitution ensures consistent development practices throughout the hackathon project.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-06-13 | **Last Amended**: 2025-12-16
